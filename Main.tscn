@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://dvpjww7hj2k7o"]
+
+[ext_resource type="Script" uid="uid://bvs54bgfplxwc" path="res://Main.gd" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://dox3uhdmp1t55" path="res://LightTile.tscn" id="2_r0du0"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -4096.0
+offset_bottom = -4096.0
+script = ExtResource("1_uu6xs")
+tile_scene = ExtResource("2_r0du0")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HBox" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="Shuffle" type="Button" parent="VBox/HBox"]
+layout_mode = 2
+text = "Shuffle"
+
+[node name="Reset" type="Button" parent="VBox/HBox"]
+layout_mode = 2
+text = "Reset"
+
+[node name="Status" type="Label" parent="VBox/HBox"]
+layout_mode = 2
+text = "Lights on"
+
+[node name="Grid" type="GridContainer" parent="VBox"]
+layout_mode = 2
+columns = 5

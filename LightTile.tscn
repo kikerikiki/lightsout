@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dox3uhdmp1t55"]
+
+[ext_resource type="Script" uid="uid://kjggsm4xevjr" path="res://LightTile.gd" id="1_qegqg"]
+
+[node name="LightTile" type="Button"]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_qegqg")
